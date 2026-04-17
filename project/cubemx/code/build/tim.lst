@@ -1,0 +1,706 @@
+ARM GAS  C:\Users\popov\AppData\Local\Temp\ccFtt89P.s 			page 1
+
+
+   1              		.cpu cortex-m3
+   2              		.eabi_attribute 20, 1
+   3              		.eabi_attribute 21, 1
+   4              		.eabi_attribute 23, 3
+   5              		.eabi_attribute 24, 1
+   6              		.eabi_attribute 25, 1
+   7              		.eabi_attribute 26, 1
+   8              		.eabi_attribute 30, 1
+   9              		.eabi_attribute 34, 1
+  10              		.eabi_attribute 18, 4
+  11              		.file	"tim.c"
+  12              		.text
+  13              	.Ltext0:
+  14              		.cfi_sections	.debug_frame
+  15              		.section	.text.MX_TIM1_Init,"ax",%progbits
+  16              		.align	1
+  17              		.global	MX_TIM1_Init
+  18              		.arch armv7-m
+  19              		.syntax unified
+  20              		.thumb
+  21              		.thumb_func
+  22              		.fpu softvfp
+  24              	MX_TIM1_Init:
+  25              	.LFB65:
+  26              		.file 1 "../Core/Src/tim.c"
+   1:../Core/Src/tim.c **** 
+  27              		.loc 1 32 1 view -0
+  28              		.cfi_startproc
+  29              		@ args = 0, pretend = 0, frame = 24
+  30              		@ frame_needed = 0, uses_anonymous_args = 0
+  31 0000 00B5     		push	{lr}
+  32              	.LCFI0:
+  33              		.cfi_def_cfa_offset 4
+  34              		.cfi_offset 14, -4
+  35 0002 87B0     		sub	sp, sp, #28
+  36              	.LCFI1:
+  37              		.cfi_def_cfa_offset 32
+  38              		.loc 1 38 3 view .LVU1
+  39              		.loc 1 38 27 is_stmt 0 view .LVU2
+  40 0004 0023     		movs	r3, #0
+  41 0006 0493     		str	r3, [sp, #16]
+  42 0008 0593     		str	r3, [sp, #20]
+  43              		.loc 1 39 3 is_stmt 1 view .LVU3
+  44              		.loc 1 39 22 is_stmt 0 view .LVU4
+  45 000a 0093     		str	r3, [sp]
+  46 000c 0193     		str	r3, [sp, #4]
+  47 000e 0293     		str	r3, [sp, #8]
+  48 0010 0393     		str	r3, [sp, #12]
+  49              		.loc 1 44 3 is_stmt 1 view .LVU5
+  50              		.loc 1 44 18 is_stmt 0 view .LVU6
+  51 0012 1648     		ldr	r0, .L9
+  52 0014 164A     		ldr	r2, .L9+4
+  53 0016 0260     		str	r2, [r0]
+  54              		.loc 1 45 3 is_stmt 1 view .LVU7
+  55              		.loc 1 45 24 is_stmt 0 view .LVU8
+  56 0018 4360     		str	r3, [r0, #4]
+  57              		.loc 1 46 3 is_stmt 1 view .LVU9
+ARM GAS  C:\Users\popov\AppData\Local\Temp\ccFtt89P.s 			page 2
+
+
+  58              		.loc 1 46 26 is_stmt 0 view .LVU10
+  59 001a 8360     		str	r3, [r0, #8]
+  60              		.loc 1 47 3 is_stmt 1 view .LVU11
+  61              		.loc 1 47 21 is_stmt 0 view .LVU12
+  62 001c 4FF6FF72 		movw	r2, #65535
+  63 0020 C260     		str	r2, [r0, #12]
+  64              		.loc 1 48 3 is_stmt 1 view .LVU13
+  65              		.loc 1 48 28 is_stmt 0 view .LVU14
+  66 0022 0361     		str	r3, [r0, #16]
+  67              		.loc 1 49 3 is_stmt 1 view .LVU15
+  68              		.loc 1 49 32 is_stmt 0 view .LVU16
+  69 0024 4361     		str	r3, [r0, #20]
+  70              		.loc 1 50 3 is_stmt 1 view .LVU17
+  71              		.loc 1 50 32 is_stmt 0 view .LVU18
+  72 0026 8361     		str	r3, [r0, #24]
+  73              		.loc 1 51 3 is_stmt 1 view .LVU19
+  74              		.loc 1 51 7 is_stmt 0 view .LVU20
+  75 0028 124B     		ldr	r3, .L9+8
+  76 002a 9847     		blx	r3
+  77              	.LVL0:
+  78              		.loc 1 51 6 view .LVU21
+  79 002c A8B9     		cbnz	r0, .L6
+  80              	.L2:
+  81              		.loc 1 55 3 is_stmt 1 view .LVU22
+  82              		.loc 1 55 37 is_stmt 0 view .LVU23
+  83 002e 0023     		movs	r3, #0
+  84 0030 0493     		str	r3, [sp, #16]
+  85              		.loc 1 56 3 is_stmt 1 view .LVU24
+  86              		.loc 1 56 33 is_stmt 0 view .LVU25
+  87 0032 0593     		str	r3, [sp, #20]
+  88              		.loc 1 57 3 is_stmt 1 view .LVU26
+  89              		.loc 1 57 7 is_stmt 0 view .LVU27
+  90 0034 04A9     		add	r1, sp, #16
+  91 0036 0D48     		ldr	r0, .L9
+  92 0038 0F4B     		ldr	r3, .L9+12
+  93 003a 9847     		blx	r3
+  94              	.LVL1:
+  95              		.loc 1 57 6 view .LVU28
+  96 003c 80B9     		cbnz	r0, .L7
+  97              	.L3:
+  98              		.loc 1 61 3 is_stmt 1 view .LVU29
+  99              		.loc 1 61 24 is_stmt 0 view .LVU30
+ 100 003e 0022     		movs	r2, #0
+ 101 0040 0092     		str	r2, [sp]
+ 102              		.loc 1 62 3 is_stmt 1 view .LVU31
+ 103              		.loc 1 62 25 is_stmt 0 view .LVU32
+ 104 0042 0123     		movs	r3, #1
+ 105 0044 0193     		str	r3, [sp, #4]
+ 106              		.loc 1 63 3 is_stmt 1 view .LVU33
+ 107              		.loc 1 63 25 is_stmt 0 view .LVU34
+ 108 0046 0292     		str	r2, [sp, #8]
+ 109              		.loc 1 64 3 is_stmt 1 view .LVU35
+ 110              		.loc 1 64 22 is_stmt 0 view .LVU36
+ 111 0048 0392     		str	r2, [sp, #12]
+ 112              		.loc 1 65 3 is_stmt 1 view .LVU37
+ 113              		.loc 1 65 7 is_stmt 0 view .LVU38
+ 114 004a 6946     		mov	r1, sp
+ARM GAS  C:\Users\popov\AppData\Local\Temp\ccFtt89P.s 			page 3
+
+
+ 115 004c 0748     		ldr	r0, .L9
+ 116 004e 0B4B     		ldr	r3, .L9+16
+ 117 0050 9847     		blx	r3
+ 118              	.LVL2:
+ 119              		.loc 1 65 6 view .LVU39
+ 120 0052 40B9     		cbnz	r0, .L8
+ 121              	.L1:
+ 122              		.loc 1 73 1 view .LVU40
+ 123 0054 07B0     		add	sp, sp, #28
+ 124              	.LCFI2:
+ 125              		.cfi_remember_state
+ 126              		.cfi_def_cfa_offset 4
+ 127              		@ sp needed
+ 128 0056 5DF804FB 		ldr	pc, [sp], #4
+ 129              	.L6:
+ 130              	.LCFI3:
+ 131              		.cfi_restore_state
+ 132              		.loc 1 53 5 is_stmt 1 view .LVU41
+ 133 005a 094B     		ldr	r3, .L9+20
+ 134 005c 9847     		blx	r3
+ 135              	.LVL3:
+ 136 005e E6E7     		b	.L2
+ 137              	.L7:
+ 138              		.loc 1 59 5 view .LVU42
+ 139 0060 074B     		ldr	r3, .L9+20
+ 140 0062 9847     		blx	r3
+ 141              	.LVL4:
+ 142 0064 EBE7     		b	.L3
+ 143              	.L8:
+ 144              		.loc 1 67 5 view .LVU43
+ 145 0066 064B     		ldr	r3, .L9+20
+ 146 0068 9847     		blx	r3
+ 147              	.LVL5:
+ 148              		.loc 1 73 1 is_stmt 0 view .LVU44
+ 149 006a F3E7     		b	.L1
+ 150              	.L10:
+ 151              		.align	2
+ 152              	.L9:
+ 153 006c 00000000 		.word	.LANCHOR0
+ 154 0070 002C0140 		.word	1073818624
+ 155 0074 00000000 		.word	HAL_TIM_IC_Init
+ 156 0078 00000000 		.word	HAL_TIMEx_MasterConfigSynchronization
+ 157 007c 00000000 		.word	HAL_TIM_IC_ConfigChannel
+ 158 0080 00000000 		.word	Error_Handler
+ 159              		.cfi_endproc
+ 160              	.LFE65:
+ 162              		.section	.text.MX_TIM3_Init,"ax",%progbits
+ 163              		.align	1
+ 164              		.global	MX_TIM3_Init
+ 165              		.syntax unified
+ 166              		.thumb
+ 167              		.thumb_func
+ 168              		.fpu softvfp
+ 170              	MX_TIM3_Init:
+ 171              	.LFB66:
+ 172              		.loc 1 76 1 is_stmt 1 view -0
+ 173              		.cfi_startproc
+ARM GAS  C:\Users\popov\AppData\Local\Temp\ccFtt89P.s 			page 4
+
+
+ 174              		@ args = 0, pretend = 0, frame = 24
+ 175              		@ frame_needed = 0, uses_anonymous_args = 0
+ 176 0000 00B5     		push	{lr}
+ 177              	.LCFI4:
+ 178              		.cfi_def_cfa_offset 4
+ 179              		.cfi_offset 14, -4
+ 180 0002 87B0     		sub	sp, sp, #28
+ 181              	.LCFI5:
+ 182              		.cfi_def_cfa_offset 32
+ 183              		.loc 1 82 3 view .LVU46
+ 184              		.loc 1 82 26 is_stmt 0 view .LVU47
+ 185 0004 0023     		movs	r3, #0
+ 186 0006 0293     		str	r3, [sp, #8]
+ 187 0008 0393     		str	r3, [sp, #12]
+ 188 000a 0493     		str	r3, [sp, #16]
+ 189 000c 0593     		str	r3, [sp, #20]
+ 190              		.loc 1 83 3 is_stmt 1 view .LVU48
+ 191              		.loc 1 83 27 is_stmt 0 view .LVU49
+ 192 000e 0093     		str	r3, [sp]
+ 193 0010 0193     		str	r3, [sp, #4]
+ 194              		.loc 1 88 3 is_stmt 1 view .LVU50
+ 195              		.loc 1 88 18 is_stmt 0 view .LVU51
+ 196 0012 1548     		ldr	r0, .L19
+ 197 0014 154A     		ldr	r2, .L19+4
+ 198 0016 0260     		str	r2, [r0]
+ 199              		.loc 1 89 3 is_stmt 1 view .LVU52
+ 200              		.loc 1 89 24 is_stmt 0 view .LVU53
+ 201 0018 41F63F72 		movw	r2, #7999
+ 202 001c 4260     		str	r2, [r0, #4]
+ 203              		.loc 1 90 3 is_stmt 1 view .LVU54
+ 204              		.loc 1 90 26 is_stmt 0 view .LVU55
+ 205 001e 8360     		str	r3, [r0, #8]
+ 206              		.loc 1 91 3 is_stmt 1 view .LVU56
+ 207              		.loc 1 91 21 is_stmt 0 view .LVU57
+ 208 0020 0922     		movs	r2, #9
+ 209 0022 C260     		str	r2, [r0, #12]
+ 210              		.loc 1 92 3 is_stmt 1 view .LVU58
+ 211              		.loc 1 92 28 is_stmt 0 view .LVU59
+ 212 0024 0361     		str	r3, [r0, #16]
+ 213              		.loc 1 93 3 is_stmt 1 view .LVU60
+ 214              		.loc 1 93 32 is_stmt 0 view .LVU61
+ 215 0026 8361     		str	r3, [r0, #24]
+ 216              		.loc 1 94 3 is_stmt 1 view .LVU62
+ 217              		.loc 1 94 7 is_stmt 0 view .LVU63
+ 218 0028 114B     		ldr	r3, .L19+8
+ 219 002a 9847     		blx	r3
+ 220              	.LVL6:
+ 221              		.loc 1 94 6 view .LVU64
+ 222 002c 90B9     		cbnz	r0, .L16
+ 223              	.L12:
+ 224              		.loc 1 98 3 is_stmt 1 view .LVU65
+ 225              		.loc 1 98 34 is_stmt 0 view .LVU66
+ 226 002e 4FF48053 		mov	r3, #4096
+ 227 0032 0293     		str	r3, [sp, #8]
+ 228              		.loc 1 99 3 is_stmt 1 view .LVU67
+ 229              		.loc 1 99 7 is_stmt 0 view .LVU68
+ 230 0034 02A9     		add	r1, sp, #8
+ARM GAS  C:\Users\popov\AppData\Local\Temp\ccFtt89P.s 			page 5
+
+
+ 231 0036 0C48     		ldr	r0, .L19
+ 232 0038 0E4B     		ldr	r3, .L19+12
+ 233 003a 9847     		blx	r3
+ 234              	.LVL7:
+ 235              		.loc 1 99 6 view .LVU69
+ 236 003c 68B9     		cbnz	r0, .L17
+ 237              	.L13:
+ 238              		.loc 1 103 3 is_stmt 1 view .LVU70
+ 239              		.loc 1 103 37 is_stmt 0 view .LVU71
+ 240 003e 0023     		movs	r3, #0
+ 241 0040 0093     		str	r3, [sp]
+ 242              		.loc 1 104 3 is_stmt 1 view .LVU72
+ 243              		.loc 1 104 33 is_stmt 0 view .LVU73
+ 244 0042 0193     		str	r3, [sp, #4]
+ 245              		.loc 1 105 3 is_stmt 1 view .LVU74
+ 246              		.loc 1 105 7 is_stmt 0 view .LVU75
+ 247 0044 6946     		mov	r1, sp
+ 248 0046 0848     		ldr	r0, .L19
+ 249 0048 0B4B     		ldr	r3, .L19+16
+ 250 004a 9847     		blx	r3
+ 251              	.LVL8:
+ 252              		.loc 1 105 6 view .LVU76
+ 253 004c 40B9     		cbnz	r0, .L18
+ 254              	.L11:
+ 255              		.loc 1 113 1 view .LVU77
+ 256 004e 07B0     		add	sp, sp, #28
+ 257              	.LCFI6:
+ 258              		.cfi_remember_state
+ 259              		.cfi_def_cfa_offset 4
+ 260              		@ sp needed
+ 261 0050 5DF804FB 		ldr	pc, [sp], #4
+ 262              	.L16:
+ 263              	.LCFI7:
+ 264              		.cfi_restore_state
+ 265              		.loc 1 96 5 is_stmt 1 view .LVU78
+ 266 0054 094B     		ldr	r3, .L19+20
+ 267 0056 9847     		blx	r3
+ 268              	.LVL9:
+ 269 0058 E9E7     		b	.L12
+ 270              	.L17:
+ 271              		.loc 1 101 5 view .LVU79
+ 272 005a 084B     		ldr	r3, .L19+20
+ 273 005c 9847     		blx	r3
+ 274              	.LVL10:
+ 275 005e EEE7     		b	.L13
+ 276              	.L18:
+ 277              		.loc 1 107 5 view .LVU80
+ 278 0060 064B     		ldr	r3, .L19+20
+ 279 0062 9847     		blx	r3
+ 280              	.LVL11:
+ 281              		.loc 1 113 1 is_stmt 0 view .LVU81
+ 282 0064 F3E7     		b	.L11
+ 283              	.L20:
+ 284 0066 00BF     		.align	2
+ 285              	.L19:
+ 286 0068 00000000 		.word	.LANCHOR1
+ 287 006c 00040040 		.word	1073742848
+ARM GAS  C:\Users\popov\AppData\Local\Temp\ccFtt89P.s 			page 6
+
+
+ 288 0070 00000000 		.word	HAL_TIM_Base_Init
+ 289 0074 00000000 		.word	HAL_TIM_ConfigClockSource
+ 290 0078 00000000 		.word	HAL_TIMEx_MasterConfigSynchronization
+ 291 007c 00000000 		.word	Error_Handler
+ 292              		.cfi_endproc
+ 293              	.LFE66:
+ 295              		.section	.text.HAL_TIM_IC_MspInit,"ax",%progbits
+ 296              		.align	1
+ 297              		.global	HAL_TIM_IC_MspInit
+ 298              		.syntax unified
+ 299              		.thumb
+ 300              		.thumb_func
+ 301              		.fpu softvfp
+ 303              	HAL_TIM_IC_MspInit:
+ 304              	.LVL12:
+ 305              	.LFB67:
+ 306              		.loc 1 116 1 is_stmt 1 view -0
+ 307              		.cfi_startproc
+ 308              		@ args = 0, pretend = 0, frame = 24
+ 309              		@ frame_needed = 0, uses_anonymous_args = 0
+ 310              		.loc 1 116 1 is_stmt 0 view .LVU83
+ 311 0000 30B5     		push	{r4, r5, lr}
+ 312              	.LCFI8:
+ 313              		.cfi_def_cfa_offset 12
+ 314              		.cfi_offset 4, -12
+ 315              		.cfi_offset 5, -8
+ 316              		.cfi_offset 14, -4
+ 317 0002 87B0     		sub	sp, sp, #28
+ 318              	.LCFI9:
+ 319              		.cfi_def_cfa_offset 40
+ 320              		.loc 1 118 3 is_stmt 1 view .LVU84
+ 321              		.loc 1 118 20 is_stmt 0 view .LVU85
+ 322 0004 0023     		movs	r3, #0
+ 323 0006 0293     		str	r3, [sp, #8]
+ 324 0008 0393     		str	r3, [sp, #12]
+ 325 000a 0493     		str	r3, [sp, #16]
+ 326 000c 0593     		str	r3, [sp, #20]
+ 327              		.loc 1 119 3 is_stmt 1 view .LVU86
+ 328              		.loc 1 119 18 is_stmt 0 view .LVU87
+ 329 000e 0268     		ldr	r2, [r0]
+ 330              		.loc 1 119 5 view .LVU88
+ 331 0010 1C4B     		ldr	r3, .L25
+ 332 0012 9A42     		cmp	r2, r3
+ 333 0014 01D0     		beq	.L24
+ 334              	.LVL13:
+ 335              	.L21:
+ 336              		.loc 1 151 1 view .LVU89
+ 337 0016 07B0     		add	sp, sp, #28
+ 338              	.LCFI10:
+ 339              		.cfi_remember_state
+ 340              		.cfi_def_cfa_offset 12
+ 341              		@ sp needed
+ 342 0018 30BD     		pop	{r4, r5, pc}
+ 343              	.LVL14:
+ 344              	.L24:
+ 345              	.LCFI11:
+ 346              		.cfi_restore_state
+ARM GAS  C:\Users\popov\AppData\Local\Temp\ccFtt89P.s 			page 7
+
+
+ 347              		.loc 1 125 5 is_stmt 1 view .LVU90
+ 348              	.LBB2:
+ 349              		.loc 1 125 5 view .LVU91
+ 350              		.loc 1 125 5 view .LVU92
+ 351 001a 03F56443 		add	r3, r3, #58368
+ 352 001e 9A69     		ldr	r2, [r3, #24]
+ 353 0020 42F40062 		orr	r2, r2, #2048
+ 354 0024 9A61     		str	r2, [r3, #24]
+ 355              		.loc 1 125 5 view .LVU93
+ 356 0026 9A69     		ldr	r2, [r3, #24]
+ 357 0028 02F40062 		and	r2, r2, #2048
+ 358 002c 0092     		str	r2, [sp]
+ 359              		.loc 1 125 5 view .LVU94
+ 360 002e 009A     		ldr	r2, [sp]
+ 361              	.LBE2:
+ 362              		.loc 1 125 5 view .LVU95
+ 363              		.loc 1 127 5 view .LVU96
+ 364              	.LBB3:
+ 365              		.loc 1 127 5 view .LVU97
+ 366              		.loc 1 127 5 view .LVU98
+ 367 0030 9A69     		ldr	r2, [r3, #24]
+ 368 0032 42F00402 		orr	r2, r2, #4
+ 369 0036 9A61     		str	r2, [r3, #24]
+ 370              		.loc 1 127 5 view .LVU99
+ 371 0038 9B69     		ldr	r3, [r3, #24]
+ 372 003a 03F00403 		and	r3, r3, #4
+ 373 003e 0193     		str	r3, [sp, #4]
+ 374              		.loc 1 127 5 view .LVU100
+ 375 0040 019B     		ldr	r3, [sp, #4]
+ 376              	.LBE3:
+ 377              		.loc 1 127 5 view .LVU101
+ 378              		.loc 1 132 5 view .LVU102
+ 379              		.loc 1 132 25 is_stmt 0 view .LVU103
+ 380 0042 4FF48073 		mov	r3, #256
+ 381 0046 0293     		str	r3, [sp, #8]
+ 382              		.loc 1 133 5 is_stmt 1 view .LVU104
+ 383              		.loc 1 134 5 view .LVU105
+ 384              		.loc 1 135 5 view .LVU106
+ 385 0048 0F4D     		ldr	r5, .L25+4
+ 386 004a 02A9     		add	r1, sp, #8
+ 387 004c 2846     		mov	r0, r5
+ 388              	.LVL15:
+ 389              		.loc 1 135 5 is_stmt 0 view .LVU107
+ 390 004e 0F4C     		ldr	r4, .L25+8
+ 391 0050 A047     		blx	r4
+ 392              	.LVL16:
+ 393              		.loc 1 137 5 is_stmt 1 view .LVU108
+ 394              		.loc 1 137 25 is_stmt 0 view .LVU109
+ 395 0052 4FF40073 		mov	r3, #512
+ 396 0056 0293     		str	r3, [sp, #8]
+ 397              		.loc 1 138 5 is_stmt 1 view .LVU110
+ 398              		.loc 1 138 26 is_stmt 0 view .LVU111
+ 399 0058 0223     		movs	r3, #2
+ 400 005a 0393     		str	r3, [sp, #12]
+ 401              		.loc 1 139 5 is_stmt 1 view .LVU112
+ 402              		.loc 1 139 27 is_stmt 0 view .LVU113
+ 403 005c 0593     		str	r3, [sp, #20]
+ARM GAS  C:\Users\popov\AppData\Local\Temp\ccFtt89P.s 			page 8
+
+
+ 404              		.loc 1 140 5 is_stmt 1 view .LVU114
+ 405 005e 02A9     		add	r1, sp, #8
+ 406 0060 2846     		mov	r0, r5
+ 407 0062 A047     		blx	r4
+ 408              	.LVL17:
+ 409              		.loc 1 143 5 view .LVU115
+ 410 0064 0022     		movs	r2, #0
+ 411 0066 0521     		movs	r1, #5
+ 412 0068 1920     		movs	r0, #25
+ 413 006a 094D     		ldr	r5, .L25+12
+ 414 006c A847     		blx	r5
+ 415              	.LVL18:
+ 416              		.loc 1 144 5 view .LVU116
+ 417 006e 1920     		movs	r0, #25
+ 418 0070 084C     		ldr	r4, .L25+16
+ 419 0072 A047     		blx	r4
+ 420              	.LVL19:
+ 421              		.loc 1 145 5 view .LVU117
+ 422 0074 0022     		movs	r2, #0
+ 423 0076 0521     		movs	r1, #5
+ 424 0078 1B20     		movs	r0, #27
+ 425 007a A847     		blx	r5
+ 426              	.LVL20:
+ 427              		.loc 1 146 5 view .LVU118
+ 428 007c 1B20     		movs	r0, #27
+ 429 007e A047     		blx	r4
+ 430              	.LVL21:
+ 431              		.loc 1 151 1 is_stmt 0 view .LVU119
+ 432 0080 C9E7     		b	.L21
+ 433              	.L26:
+ 434 0082 00BF     		.align	2
+ 435              	.L25:
+ 436 0084 002C0140 		.word	1073818624
+ 437 0088 00080140 		.word	1073809408
+ 438 008c 00000000 		.word	HAL_GPIO_Init
+ 439 0090 00000000 		.word	HAL_NVIC_SetPriority
+ 440 0094 00000000 		.word	HAL_NVIC_EnableIRQ
+ 441              		.cfi_endproc
+ 442              	.LFE67:
+ 444              		.section	.text.HAL_TIM_Base_MspInit,"ax",%progbits
+ 445              		.align	1
+ 446              		.global	HAL_TIM_Base_MspInit
+ 447              		.syntax unified
+ 448              		.thumb
+ 449              		.thumb_func
+ 450              		.fpu softvfp
+ 452              	HAL_TIM_Base_MspInit:
+ 453              	.LVL22:
+ 454              	.LFB68:
+ 455              		.loc 1 154 1 is_stmt 1 view -0
+ 456              		.cfi_startproc
+ 457              		@ args = 0, pretend = 0, frame = 8
+ 458              		@ frame_needed = 0, uses_anonymous_args = 0
+ 459              		@ link register save eliminated.
+ 460              		.loc 1 156 3 view .LVU121
+ 461              		.loc 1 156 20 is_stmt 0 view .LVU122
+ 462 0000 0268     		ldr	r2, [r0]
+ARM GAS  C:\Users\popov\AppData\Local\Temp\ccFtt89P.s 			page 9
+
+
+ 463              		.loc 1 156 5 view .LVU123
+ 464 0002 094B     		ldr	r3, .L34
+ 465 0004 9A42     		cmp	r2, r3
+ 466 0006 00D0     		beq	.L33
+ 467 0008 7047     		bx	lr
+ 468              	.L33:
+ 469              		.loc 1 154 1 view .LVU124
+ 470 000a 82B0     		sub	sp, sp, #8
+ 471              	.LCFI12:
+ 472              		.cfi_def_cfa_offset 8
+ 473              		.loc 1 162 5 is_stmt 1 view .LVU125
+ 474              	.LBB4:
+ 475              		.loc 1 162 5 view .LVU126
+ 476              		.loc 1 162 5 view .LVU127
+ 477 000c 03F50333 		add	r3, r3, #134144
+ 478 0010 DA69     		ldr	r2, [r3, #28]
+ 479 0012 42F00202 		orr	r2, r2, #2
+ 480 0016 DA61     		str	r2, [r3, #28]
+ 481              		.loc 1 162 5 view .LVU128
+ 482 0018 DB69     		ldr	r3, [r3, #28]
+ 483 001a 03F00203 		and	r3, r3, #2
+ 484 001e 0193     		str	r3, [sp, #4]
+ 485              		.loc 1 162 5 view .LVU129
+ 486 0020 019B     		ldr	r3, [sp, #4]
+ 487              	.LBE4:
+ 488              		.loc 1 162 5 view .LVU130
+ 489              		.loc 1 167 1 is_stmt 0 view .LVU131
+ 490 0022 02B0     		add	sp, sp, #8
+ 491              	.LCFI13:
+ 492              		.cfi_def_cfa_offset 0
+ 493              		@ sp needed
+ 494 0024 7047     		bx	lr
+ 495              	.L35:
+ 496 0026 00BF     		.align	2
+ 497              	.L34:
+ 498 0028 00040040 		.word	1073742848
+ 499              		.cfi_endproc
+ 500              	.LFE68:
+ 502              		.section	.text.HAL_TIM_IC_MspDeInit,"ax",%progbits
+ 503              		.align	1
+ 504              		.global	HAL_TIM_IC_MspDeInit
+ 505              		.syntax unified
+ 506              		.thumb
+ 507              		.thumb_func
+ 508              		.fpu softvfp
+ 510              	HAL_TIM_IC_MspDeInit:
+ 511              	.LVL23:
+ 512              	.LFB69:
+ 513              		.loc 1 170 1 is_stmt 1 view -0
+ 514              		.cfi_startproc
+ 515              		@ args = 0, pretend = 0, frame = 0
+ 516              		@ frame_needed = 0, uses_anonymous_args = 0
+ 517              		.loc 1 172 3 view .LVU133
+ 518              		.loc 1 172 18 is_stmt 0 view .LVU134
+ 519 0000 0268     		ldr	r2, [r0]
+ 520              		.loc 1 172 5 view .LVU135
+ 521 0002 0A4B     		ldr	r3, .L43
+ARM GAS  C:\Users\popov\AppData\Local\Temp\ccFtt89P.s 			page 10
+
+
+ 522 0004 9A42     		cmp	r2, r3
+ 523 0006 00D0     		beq	.L42
+ 524 0008 7047     		bx	lr
+ 525              	.L42:
+ 526              		.loc 1 170 1 view .LVU136
+ 527 000a 10B5     		push	{r4, lr}
+ 528              	.LCFI14:
+ 529              		.cfi_def_cfa_offset 8
+ 530              		.cfi_offset 4, -8
+ 531              		.cfi_offset 14, -4
+ 532              		.loc 1 178 5 is_stmt 1 view .LVU137
+ 533 000c 084A     		ldr	r2, .L43+4
+ 534 000e 9369     		ldr	r3, [r2, #24]
+ 535 0010 23F40063 		bic	r3, r3, #2048
+ 536 0014 9361     		str	r3, [r2, #24]
+ 537              		.loc 1 184 5 view .LVU138
+ 538 0016 4FF44071 		mov	r1, #768
+ 539 001a 0648     		ldr	r0, .L43+8
+ 540              	.LVL24:
+ 541              		.loc 1 184 5 is_stmt 0 view .LVU139
+ 542 001c 064B     		ldr	r3, .L43+12
+ 543 001e 9847     		blx	r3
+ 544              	.LVL25:
+ 545              		.loc 1 187 5 is_stmt 1 view .LVU140
+ 546 0020 1920     		movs	r0, #25
+ 547 0022 064C     		ldr	r4, .L43+16
+ 548 0024 A047     		blx	r4
+ 549              	.LVL26:
+ 550              		.loc 1 188 5 view .LVU141
+ 551 0026 1B20     		movs	r0, #27
+ 552 0028 A047     		blx	r4
+ 553              	.LVL27:
+ 554              		.loc 1 193 1 is_stmt 0 view .LVU142
+ 555 002a 10BD     		pop	{r4, pc}
+ 556              	.L44:
+ 557              		.align	2
+ 558              	.L43:
+ 559 002c 002C0140 		.word	1073818624
+ 560 0030 00100240 		.word	1073876992
+ 561 0034 00080140 		.word	1073809408
+ 562 0038 00000000 		.word	HAL_GPIO_DeInit
+ 563 003c 00000000 		.word	HAL_NVIC_DisableIRQ
+ 564              		.cfi_endproc
+ 565              	.LFE69:
+ 567              		.section	.text.HAL_TIM_Base_MspDeInit,"ax",%progbits
+ 568              		.align	1
+ 569              		.global	HAL_TIM_Base_MspDeInit
+ 570              		.syntax unified
+ 571              		.thumb
+ 572              		.thumb_func
+ 573              		.fpu softvfp
+ 575              	HAL_TIM_Base_MspDeInit:
+ 576              	.LVL28:
+ 577              	.LFB70:
+ 578              		.loc 1 196 1 is_stmt 1 view -0
+ 579              		.cfi_startproc
+ 580              		@ args = 0, pretend = 0, frame = 0
+ARM GAS  C:\Users\popov\AppData\Local\Temp\ccFtt89P.s 			page 11
+
+
+ 581              		@ frame_needed = 0, uses_anonymous_args = 0
+ 582              		@ link register save eliminated.
+ 583              		.loc 1 198 3 view .LVU144
+ 584              		.loc 1 198 20 is_stmt 0 view .LVU145
+ 585 0000 0268     		ldr	r2, [r0]
+ 586              		.loc 1 198 5 view .LVU146
+ 587 0002 054B     		ldr	r3, .L48
+ 588 0004 9A42     		cmp	r2, r3
+ 589 0006 00D0     		beq	.L47
+ 590              	.L45:
+ 591              		.loc 1 209 1 view .LVU147
+ 592 0008 7047     		bx	lr
+ 593              	.L47:
+ 594              		.loc 1 204 5 is_stmt 1 view .LVU148
+ 595 000a 044A     		ldr	r2, .L48+4
+ 596 000c D369     		ldr	r3, [r2, #28]
+ 597 000e 23F00203 		bic	r3, r3, #2
+ 598 0012 D361     		str	r3, [r2, #28]
+ 599              		.loc 1 209 1 is_stmt 0 view .LVU149
+ 600 0014 F8E7     		b	.L45
+ 601              	.L49:
+ 602 0016 00BF     		.align	2
+ 603              	.L48:
+ 604 0018 00040040 		.word	1073742848
+ 605 001c 00100240 		.word	1073876992
+ 606              		.cfi_endproc
+ 607              	.LFE70:
+ 609              		.global	htim3
+ 610              		.global	htim1
+ 611              		.section	.bss.htim1,"aw",%nobits
+ 612              		.align	2
+ 613              		.set	.LANCHOR0,. + 0
+ 616              	htim1:
+ 617 0000 00000000 		.space	72
+ 617      00000000 
+ 617      00000000 
+ 617      00000000 
+ 617      00000000 
+ 618              		.section	.bss.htim3,"aw",%nobits
+ 619              		.align	2
+ 620              		.set	.LANCHOR1,. + 0
+ 623              	htim3:
+ 624 0000 00000000 		.space	72
+ 624      00000000 
+ 624      00000000 
+ 624      00000000 
+ 624      00000000 
+ 625              		.text
+ 626              	.Letext0:
+ 627              		.file 2 "../e:\\petar\\etf\\4. godina (ir)\\7. semestar\\mips\\eclipse embedded cdt\\gnu mcu\\arm-
+ 628              		.file 3 "../e:\\petar\\etf\\4. godina (ir)\\7. semestar\\mips\\eclipse embedded cdt\\gnu mcu\\arm-
+ 629              		.file 4 "../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103x6.h"
+ 630              		.file 5 "../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h"
+ 631              		.file 6 "../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h"
+ 632              		.file 7 "../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h"
+ 633              		.file 8 "../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h"
+ 634              		.file 9 "../Core/Inc/tim.h"
+ARM GAS  C:\Users\popov\AppData\Local\Temp\ccFtt89P.s 			page 12
+
+
+ 635              		.file 10 "../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h"
+ 636              		.file 11 "../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h"
+ 637              		.file 12 "../Core/Inc/main.h"
+ARM GAS  C:\Users\popov\AppData\Local\Temp\ccFtt89P.s 			page 13
+
+
+DEFINED SYMBOLS
+                            *ABS*:0000000000000000 tim.c
+C:\Users\popov\AppData\Local\Temp\ccFtt89P.s:16     .text.MX_TIM1_Init:0000000000000000 $t
+C:\Users\popov\AppData\Local\Temp\ccFtt89P.s:24     .text.MX_TIM1_Init:0000000000000000 MX_TIM1_Init
+C:\Users\popov\AppData\Local\Temp\ccFtt89P.s:153    .text.MX_TIM1_Init:000000000000006c $d
+C:\Users\popov\AppData\Local\Temp\ccFtt89P.s:163    .text.MX_TIM3_Init:0000000000000000 $t
+C:\Users\popov\AppData\Local\Temp\ccFtt89P.s:170    .text.MX_TIM3_Init:0000000000000000 MX_TIM3_Init
+C:\Users\popov\AppData\Local\Temp\ccFtt89P.s:286    .text.MX_TIM3_Init:0000000000000068 $d
+C:\Users\popov\AppData\Local\Temp\ccFtt89P.s:296    .text.HAL_TIM_IC_MspInit:0000000000000000 $t
+C:\Users\popov\AppData\Local\Temp\ccFtt89P.s:303    .text.HAL_TIM_IC_MspInit:0000000000000000 HAL_TIM_IC_MspInit
+C:\Users\popov\AppData\Local\Temp\ccFtt89P.s:436    .text.HAL_TIM_IC_MspInit:0000000000000084 $d
+C:\Users\popov\AppData\Local\Temp\ccFtt89P.s:445    .text.HAL_TIM_Base_MspInit:0000000000000000 $t
+C:\Users\popov\AppData\Local\Temp\ccFtt89P.s:452    .text.HAL_TIM_Base_MspInit:0000000000000000 HAL_TIM_Base_MspInit
+C:\Users\popov\AppData\Local\Temp\ccFtt89P.s:498    .text.HAL_TIM_Base_MspInit:0000000000000028 $d
+C:\Users\popov\AppData\Local\Temp\ccFtt89P.s:503    .text.HAL_TIM_IC_MspDeInit:0000000000000000 $t
+C:\Users\popov\AppData\Local\Temp\ccFtt89P.s:510    .text.HAL_TIM_IC_MspDeInit:0000000000000000 HAL_TIM_IC_MspDeInit
+C:\Users\popov\AppData\Local\Temp\ccFtt89P.s:559    .text.HAL_TIM_IC_MspDeInit:000000000000002c $d
+C:\Users\popov\AppData\Local\Temp\ccFtt89P.s:568    .text.HAL_TIM_Base_MspDeInit:0000000000000000 $t
+C:\Users\popov\AppData\Local\Temp\ccFtt89P.s:575    .text.HAL_TIM_Base_MspDeInit:0000000000000000 HAL_TIM_Base_MspDeInit
+C:\Users\popov\AppData\Local\Temp\ccFtt89P.s:604    .text.HAL_TIM_Base_MspDeInit:0000000000000018 $d
+C:\Users\popov\AppData\Local\Temp\ccFtt89P.s:623    .bss.htim3:0000000000000000 htim3
+C:\Users\popov\AppData\Local\Temp\ccFtt89P.s:616    .bss.htim1:0000000000000000 htim1
+C:\Users\popov\AppData\Local\Temp\ccFtt89P.s:612    .bss.htim1:0000000000000000 $d
+C:\Users\popov\AppData\Local\Temp\ccFtt89P.s:619    .bss.htim3:0000000000000000 $d
+
+UNDEFINED SYMBOLS
+HAL_TIM_IC_Init
+HAL_TIMEx_MasterConfigSynchronization
+HAL_TIM_IC_ConfigChannel
+Error_Handler
+HAL_TIM_Base_Init
+HAL_TIM_ConfigClockSource
+HAL_GPIO_Init
+HAL_NVIC_SetPriority
+HAL_NVIC_EnableIRQ
+HAL_GPIO_DeInit
+HAL_NVIC_DisableIRQ

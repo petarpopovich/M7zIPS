@@ -1,0 +1,767 @@
+ARM GAS  C:\Users\popov\AppData\Local\Temp\cccVI6EO.s 			page 1
+
+
+   1              		.cpu cortex-m3
+   2              		.eabi_attribute 20, 1
+   3              		.eabi_attribute 21, 1
+   4              		.eabi_attribute 23, 3
+   5              		.eabi_attribute 24, 1
+   6              		.eabi_attribute 25, 1
+   7              		.eabi_attribute 26, 1
+   8              		.eabi_attribute 30, 1
+   9              		.eabi_attribute 34, 1
+  10              		.eabi_attribute 18, 4
+  11              		.file	"homework.c"
+  12              		.text
+  13              	.Ltext0:
+  14              		.cfi_sections	.debug_frame
+  15              		.global	__aeabi_f2iz
+  16              		.section	.text.homeworkTask,"ax",%progbits
+  17              		.align	1
+  18              		.arch armv7-m
+  19              		.syntax unified
+  20              		.thumb
+  21              		.thumb_func
+  22              		.fpu softvfp
+  24              	homeworkTask:
+  25              	.LVL0:
+  26              	.LFB4:
+  27              		.file 1 "../Core/Src/homework.c"
+   1:../Core/Src/homework.c **** 
+  28              		.loc 1 26 1 view -0
+  29              		.cfi_startproc
+  30              		@ args = 0, pretend = 0, frame = 72
+  31              		@ frame_needed = 0, uses_anonymous_args = 0
+  32              		.loc 1 26 1 is_stmt 0 view .LVU1
+  33 0000 2DE9F04F 		push	{r4, r5, r6, r7, r8, r9, r10, fp, lr}
+  34              	.LCFI0:
+  35              		.cfi_def_cfa_offset 36
+  36              		.cfi_offset 4, -36
+  37              		.cfi_offset 5, -32
+  38              		.cfi_offset 6, -28
+  39              		.cfi_offset 7, -24
+  40              		.cfi_offset 8, -20
+  41              		.cfi_offset 9, -16
+  42              		.cfi_offset 10, -12
+  43              		.cfi_offset 11, -8
+  44              		.cfi_offset 14, -4
+  45 0004 93B0     		sub	sp, sp, #76
+  46              	.LCFI1:
+  47              		.cfi_def_cfa_offset 112
+  48              		.loc 1 27 2 is_stmt 1 view .LVU2
+  49 0006 9021     		movs	r1, #144
+  50 0008 0020     		movs	r0, #0
+  51              	.LVL1:
+  52              		.loc 1 27 2 is_stmt 0 view .LVU3
+  53 000a 7D4B     		ldr	r3, .L33
+  54 000c 9847     		blx	r3
+  55              	.LVL2:
+  56              		.loc 1 28 2 is_stmt 1 view .LVU4
+  57              		.loc 1 28 7 is_stmt 0 view .LVU5
+ARM GAS  C:\Users\popov\AppData\Local\Temp\cccVI6EO.s 			page 2
+
+
+  58 000e 7D4A     		ldr	r2, .L33+4
+  59 0010 0EAB     		add	r3, sp, #56
+  60 0012 07CA     		ldm	r2, {r0, r1, r2}
+  61 0014 03C3     		stmia	r3!, {r0, r1}
+  62 0016 1A70     		strb	r2, [r3]
+  63 0018 0024     		movs	r4, #0
+  64 001a CDF84140 		str	r4, [sp, #65]	@ unaligned
+  65 001e ADF84540 		strh	r4, [sp, #69]	@ unaligned
+  66              		.loc 1 29 2 is_stmt 1 view .LVU6
+  67              	.LBB2:
+  68              		.loc 1 29 7 view .LVU7
+  69              	.LVL3:
+  70              		.loc 1 29 2 is_stmt 0 view .LVU8
+  71 0022 07E0     		b	.L2
+  72              	.LVL4:
+  73              	.L3:
+  74              		.loc 1 29 45 is_stmt 1 discriminator 3 view .LVU9
+  75              		.loc 1 29 82 is_stmt 0 discriminator 3 view .LVU10
+  76 0024 12AB     		add	r3, sp, #72
+  77 0026 2344     		add	r3, r3, r4
+  78              		.loc 1 29 45 discriminator 3 view .LVU11
+  79 0028 13F8101C 		ldrb	r1, [r3, #-16]	@ zero_extendqisi2
+  80 002c 0120     		movs	r0, #1
+  81 002e 744B     		ldr	r3, .L33
+  82 0030 9847     		blx	r3
+  83              	.LVL5:
+  84              		.loc 1 29 40 is_stmt 1 discriminator 3 view .LVU12
+  85              		.loc 1 29 41 is_stmt 0 discriminator 3 view .LVU13
+  86 0032 0134     		adds	r4, r4, #1
+  87              	.LVL6:
+  88              	.L2:
+  89              		.loc 1 29 18 is_stmt 1 discriminator 1 view .LVU14
+  90              		.loc 1 29 22 is_stmt 0 discriminator 1 view .LVU15
+  91 0034 0EA8     		add	r0, sp, #56
+  92 0036 744B     		ldr	r3, .L33+8
+  93 0038 9847     		blx	r3
+  94              	.LVL7:
+  95              		.loc 1 29 2 discriminator 1 view .LVU16
+  96 003a A042     		cmp	r0, r4
+  97 003c F2D8     		bhi	.L3
+  98              	.LBE2:
+  99              		.loc 1 31 2 is_stmt 1 view .LVU17
+ 100 003e 8021     		movs	r1, #128
+ 101 0040 0020     		movs	r0, #0
+ 102 0042 6F4B     		ldr	r3, .L33
+ 103 0044 9847     		blx	r3
+ 104              	.LVL8:
+ 105              		.loc 1 32 2 view .LVU18
+ 106              		.loc 1 32 7 is_stmt 0 view .LVU19
+ 107 0046 0AAB     		add	r3, sp, #40
+ 108 0048 704A     		ldr	r2, .L33+12
+ 109 004a 07CA     		ldm	r2, {r0, r1, r2}
+ 110 004c 03C3     		stmia	r3!, {r0, r1}
+ 111 004e 1A70     		strb	r2, [r3]
+ 112 0050 0024     		movs	r4, #0
+ 113              	.LVL9:
+ 114              		.loc 1 32 7 view .LVU20
+ARM GAS  C:\Users\popov\AppData\Local\Temp\cccVI6EO.s 			page 3
+
+
+ 115 0052 CDF83140 		str	r4, [sp, #49]	@ unaligned
+ 116 0056 ADF83540 		strh	r4, [sp, #53]	@ unaligned
+ 117              		.loc 1 33 2 is_stmt 1 view .LVU21
+ 118              	.LBB3:
+ 119              		.loc 1 33 7 view .LVU22
+ 120              	.LVL10:
+ 121              		.loc 1 33 2 is_stmt 0 view .LVU23
+ 122 005a 07E0     		b	.L4
+ 123              	.LVL11:
+ 124              	.L5:
+ 125              		.loc 1 33 45 is_stmt 1 discriminator 3 view .LVU24
+ 126              		.loc 1 33 82 is_stmt 0 discriminator 3 view .LVU25
+ 127 005c 12AB     		add	r3, sp, #72
+ 128 005e 2344     		add	r3, r3, r4
+ 129              		.loc 1 33 45 discriminator 3 view .LVU26
+ 130 0060 13F8201C 		ldrb	r1, [r3, #-32]	@ zero_extendqisi2
+ 131 0064 0120     		movs	r0, #1
+ 132 0066 664B     		ldr	r3, .L33
+ 133 0068 9847     		blx	r3
+ 134              	.LVL12:
+ 135              		.loc 1 33 40 is_stmt 1 discriminator 3 view .LVU27
+ 136              		.loc 1 33 41 is_stmt 0 discriminator 3 view .LVU28
+ 137 006a 0134     		adds	r4, r4, #1
+ 138              	.LVL13:
+ 139              	.L4:
+ 140              		.loc 1 33 18 is_stmt 1 discriminator 1 view .LVU29
+ 141              		.loc 1 33 22 is_stmt 0 discriminator 1 view .LVU30
+ 142 006c 0AA8     		add	r0, sp, #40
+ 143 006e 664B     		ldr	r3, .L33+8
+ 144 0070 9847     		blx	r3
+ 145              	.LVL14:
+ 146              		.loc 1 33 2 discriminator 1 view .LVU31
+ 147 0072 A042     		cmp	r0, r4
+ 148 0074 F2D8     		bhi	.L5
+ 149              	.LBE3:
+ 150              		.loc 1 35 2 is_stmt 1 view .LVU32
+ 151 0076 C021     		movs	r1, #192
+ 152 0078 0020     		movs	r0, #0
+ 153 007a 614B     		ldr	r3, .L33
+ 154 007c 9847     		blx	r3
+ 155              	.LVL15:
+ 156              		.loc 1 36 2 view .LVU33
+ 157              		.loc 1 36 7 is_stmt 0 view .LVU34
+ 158 007e 06AB     		add	r3, sp, #24
+ 159 0080 634A     		ldr	r2, .L33+16
+ 160 0082 07CA     		ldm	r2, {r0, r1, r2}
+ 161 0084 03C3     		stmia	r3!, {r0, r1}
+ 162 0086 1A70     		strb	r2, [r3]
+ 163 0088 0024     		movs	r4, #0
+ 164              	.LVL16:
+ 165              		.loc 1 36 7 view .LVU35
+ 166 008a CDF82140 		str	r4, [sp, #33]	@ unaligned
+ 167 008e ADF82540 		strh	r4, [sp, #37]	@ unaligned
+ 168              		.loc 1 37 2 is_stmt 1 view .LVU36
+ 169              	.LBB4:
+ 170              		.loc 1 37 7 view .LVU37
+ 171              	.LVL17:
+ARM GAS  C:\Users\popov\AppData\Local\Temp\cccVI6EO.s 			page 4
+
+
+ 172              		.loc 1 37 2 is_stmt 0 view .LVU38
+ 173 0092 07E0     		b	.L6
+ 174              	.LVL18:
+ 175              	.L7:
+ 176              		.loc 1 37 45 is_stmt 1 discriminator 3 view .LVU39
+ 177              		.loc 1 37 82 is_stmt 0 discriminator 3 view .LVU40
+ 178 0094 12AB     		add	r3, sp, #72
+ 179 0096 2344     		add	r3, r3, r4
+ 180              		.loc 1 37 45 discriminator 3 view .LVU41
+ 181 0098 13F8301C 		ldrb	r1, [r3, #-48]	@ zero_extendqisi2
+ 182 009c 0120     		movs	r0, #1
+ 183 009e 584B     		ldr	r3, .L33
+ 184 00a0 9847     		blx	r3
+ 185              	.LVL19:
+ 186              		.loc 1 37 40 is_stmt 1 discriminator 3 view .LVU42
+ 187              		.loc 1 37 41 is_stmt 0 discriminator 3 view .LVU43
+ 188 00a2 0134     		adds	r4, r4, #1
+ 189              	.LVL20:
+ 190              	.L6:
+ 191              		.loc 1 37 18 is_stmt 1 discriminator 1 view .LVU44
+ 192              		.loc 1 37 22 is_stmt 0 discriminator 1 view .LVU45
+ 193 00a4 06A8     		add	r0, sp, #24
+ 194 00a6 584B     		ldr	r3, .L33+8
+ 195 00a8 9847     		blx	r3
+ 196              	.LVL21:
+ 197              		.loc 1 37 2 discriminator 1 view .LVU46
+ 198 00aa A042     		cmp	r0, r4
+ 199 00ac F2D8     		bhi	.L7
+ 200              	.LBE4:
+ 201              		.loc 1 43 6 view .LVU47
+ 202 00ae 0025     		movs	r5, #0
+ 203              		.loc 1 41 6 view .LVU48
+ 204 00b0 4FF0FF3B 		mov	fp, #-1
+ 205              		.loc 1 40 6 view .LVU49
+ 206 00b4 DA46     		mov	r10, fp
+ 207              		.loc 1 39 6 view .LVU50
+ 208 00b6 D946     		mov	r9, fp
+ 209 00b8 83E0     		b	.L24
+ 210              	.LVL22:
+ 211              	.L31:
+ 212              	.LBB5:
+ 213              		.loc 1 51 25 discriminator 1 view .LVU51
+ 214 00ba BA45     		cmp	r10, r7
+ 215 00bc 40F09180 		bne	.L8
+ 216              		.loc 1 51 46 discriminator 2 view .LVU52
+ 217 00c0 8345     		cmp	fp, r0
+ 218 00c2 40F08E80 		bne	.L8
+ 219              		.loc 1 51 46 discriminator 2 view .LVU53
+ 220 00c6 79E0     		b	.L9
+ 221              	.LVL23:
+ 222              	.L32:
+ 223              	.LBB6:
+ 224              		.loc 1 59 4 is_stmt 1 view .LVU54
+ 225              		.loc 1 60 4 view .LVU55
+ 226 00c8 0A22     		movs	r2, #10
+ 227 00ca 6946     		mov	r1, sp
+ 228 00cc 3046     		mov	r0, r6
+ARM GAS  C:\Users\popov\AppData\Local\Temp\cccVI6EO.s 			page 5
+
+
+ 229 00ce 514B     		ldr	r3, .L33+20
+ 230 00d0 9847     		blx	r3
+ 231              	.LVL24:
+ 232              		.loc 1 61 4 view .LVU56
+ 233 00d2 9A21     		movs	r1, #154
+ 234 00d4 0020     		movs	r0, #0
+ 235 00d6 4A4B     		ldr	r3, .L33
+ 236 00d8 9847     		blx	r3
+ 237              	.LVL25:
+ 238              		.loc 1 62 4 view .LVU57
+ 239              	.LBB7:
+ 240              		.loc 1 62 9 view .LVU58
+ 241              		.loc 1 62 13 is_stmt 0 view .LVU59
+ 242 00da 0024     		movs	r4, #0
+ 243              	.LVL26:
+ 244              	.L12:
+ 245              		.loc 1 62 20 is_stmt 1 discriminator 1 view .LVU60
+ 246              		.loc 1 62 24 is_stmt 0 discriminator 1 view .LVU61
+ 247 00dc 6846     		mov	r0, sp
+ 248 00de 4A4B     		ldr	r3, .L33+8
+ 249 00e0 9847     		blx	r3
+ 250              	.LVL27:
+ 251              		.loc 1 62 4 discriminator 1 view .LVU62
+ 252 00e2 A042     		cmp	r0, r4
+ 253 00e4 08D9     		bls	.L26
+ 254              		.loc 1 62 46 is_stmt 1 discriminator 3 view .LVU63
+ 255              		.loc 1 62 82 is_stmt 0 discriminator 3 view .LVU64
+ 256 00e6 12AB     		add	r3, sp, #72
+ 257 00e8 2344     		add	r3, r3, r4
+ 258              		.loc 1 62 46 discriminator 3 view .LVU65
+ 259 00ea 13F8481C 		ldrb	r1, [r3, #-72]	@ zero_extendqisi2
+ 260 00ee 0120     		movs	r0, #1
+ 261 00f0 434B     		ldr	r3, .L33
+ 262 00f2 9847     		blx	r3
+ 263              	.LVL28:
+ 264              		.loc 1 62 41 is_stmt 1 discriminator 3 view .LVU66
+ 265              		.loc 1 62 42 is_stmt 0 discriminator 3 view .LVU67
+ 266 00f4 0134     		adds	r4, r4, #1
+ 267              	.LVL29:
+ 268              		.loc 1 62 42 discriminator 3 view .LVU68
+ 269 00f6 F1E7     		b	.L12
+ 270              	.L26:
+ 271              		.loc 1 62 42 discriminator 3 view .LVU69
+ 272              	.LBE7:
+ 273              		.loc 1 64 4 is_stmt 1 view .LVU70
+ 274 00f8 8A21     		movs	r1, #138
+ 275 00fa 0020     		movs	r0, #0
+ 276 00fc 404B     		ldr	r3, .L33
+ 277 00fe 9847     		blx	r3
+ 278              	.LVL30:
+ 279              		.loc 1 65 4 view .LVU71
+ 280              	.LBB8:
+ 281              		.loc 1 65 9 view .LVU72
+ 282              		.loc 1 65 13 is_stmt 0 view .LVU73
+ 283 0100 0024     		movs	r4, #0
+ 284              	.LVL31:
+ 285              	.L14:
+ARM GAS  C:\Users\popov\AppData\Local\Temp\cccVI6EO.s 			page 6
+
+
+ 286              		.loc 1 65 20 is_stmt 1 discriminator 1 view .LVU74
+ 287              		.loc 1 65 4 is_stmt 0 discriminator 1 view .LVU75
+ 288 0102 052C     		cmp	r4, #5
+ 289 0104 05DC     		bgt	.L27
+ 290              		.loc 1 65 32 is_stmt 1 discriminator 3 view .LVU76
+ 291 0106 2021     		movs	r1, #32
+ 292 0108 0120     		movs	r0, #1
+ 293 010a 3D4B     		ldr	r3, .L33
+ 294 010c 9847     		blx	r3
+ 295              	.LVL32:
+ 296              		.loc 1 65 27 discriminator 3 view .LVU77
+ 297              		.loc 1 65 28 is_stmt 0 discriminator 3 view .LVU78
+ 298 010e 0134     		adds	r4, r4, #1
+ 299              	.LVL33:
+ 300              		.loc 1 65 28 discriminator 3 view .LVU79
+ 301 0110 F7E7     		b	.L14
+ 302              	.L27:
+ 303              		.loc 1 65 28 discriminator 3 view .LVU80
+ 304              	.LBE8:
+ 305              		.loc 1 66 4 is_stmt 1 view .LVU81
+ 306              		.loc 1 67 4 view .LVU82
+ 307 0112 0A22     		movs	r2, #10
+ 308 0114 02A9     		add	r1, sp, #8
+ 309 0116 3846     		mov	r0, r7
+ 310 0118 3E4B     		ldr	r3, .L33+20
+ 311 011a 9847     		blx	r3
+ 312              	.LVL34:
+ 313              		.loc 1 68 4 view .LVU83
+ 314 011c 8A21     		movs	r1, #138
+ 315 011e 0020     		movs	r0, #0
+ 316 0120 374B     		ldr	r3, .L33
+ 317 0122 9847     		blx	r3
+ 318              	.LVL35:
+ 319              		.loc 1 69 4 view .LVU84
+ 320              	.LBB9:
+ 321              		.loc 1 69 9 view .LVU85
+ 322              		.loc 1 69 13 is_stmt 0 view .LVU86
+ 323 0124 0024     		movs	r4, #0
+ 324              	.LVL36:
+ 325              	.L16:
+ 326              		.loc 1 69 20 is_stmt 1 discriminator 1 view .LVU87
+ 327              		.loc 1 69 24 is_stmt 0 discriminator 1 view .LVU88
+ 328 0126 02A8     		add	r0, sp, #8
+ 329 0128 374B     		ldr	r3, .L33+8
+ 330 012a 9847     		blx	r3
+ 331              	.LVL37:
+ 332              		.loc 1 69 4 discriminator 1 view .LVU89
+ 333 012c A042     		cmp	r0, r4
+ 334 012e 08D9     		bls	.L28
+ 335              		.loc 1 69 46 is_stmt 1 discriminator 3 view .LVU90
+ 336              		.loc 1 69 82 is_stmt 0 discriminator 3 view .LVU91
+ 337 0130 12AB     		add	r3, sp, #72
+ 338 0132 2344     		add	r3, r3, r4
+ 339              		.loc 1 69 46 discriminator 3 view .LVU92
+ 340 0134 13F8401C 		ldrb	r1, [r3, #-64]	@ zero_extendqisi2
+ 341 0138 0120     		movs	r0, #1
+ 342 013a 314B     		ldr	r3, .L33
+ARM GAS  C:\Users\popov\AppData\Local\Temp\cccVI6EO.s 			page 7
+
+
+ 343 013c 9847     		blx	r3
+ 344              	.LVL38:
+ 345              		.loc 1 69 41 is_stmt 1 discriminator 3 view .LVU93
+ 346              		.loc 1 69 42 is_stmt 0 discriminator 3 view .LVU94
+ 347 013e 0134     		adds	r4, r4, #1
+ 348              	.LVL39:
+ 349              		.loc 1 69 42 discriminator 3 view .LVU95
+ 350 0140 F1E7     		b	.L16
+ 351              	.L28:
+ 352              		.loc 1 69 42 discriminator 3 view .LVU96
+ 353              	.LBE9:
+ 354              		.loc 1 71 4 is_stmt 1 view .LVU97
+ 355 0142 CA21     		movs	r1, #202
+ 356 0144 0020     		movs	r0, #0
+ 357 0146 2E4B     		ldr	r3, .L33
+ 358 0148 9847     		blx	r3
+ 359              	.LVL40:
+ 360              		.loc 1 72 4 view .LVU98
+ 361              	.LBB10:
+ 362              		.loc 1 72 9 view .LVU99
+ 363              		.loc 1 72 13 is_stmt 0 view .LVU100
+ 364 014a 0024     		movs	r4, #0
+ 365              	.LVL41:
+ 366              	.L18:
+ 367              		.loc 1 72 20 is_stmt 1 discriminator 1 view .LVU101
+ 368              		.loc 1 72 4 is_stmt 0 discriminator 1 view .LVU102
+ 369 014c 052C     		cmp	r4, #5
+ 370 014e 05DC     		bgt	.L29
+ 371              		.loc 1 72 32 is_stmt 1 discriminator 3 view .LVU103
+ 372 0150 2021     		movs	r1, #32
+ 373 0152 0120     		movs	r0, #1
+ 374 0154 2A4B     		ldr	r3, .L33
+ 375 0156 9847     		blx	r3
+ 376              	.LVL42:
+ 377              		.loc 1 72 27 discriminator 3 view .LVU104
+ 378              		.loc 1 72 28 is_stmt 0 discriminator 3 view .LVU105
+ 379 0158 0134     		adds	r4, r4, #1
+ 380              	.LVL43:
+ 381              		.loc 1 72 28 discriminator 3 view .LVU106
+ 382 015a F7E7     		b	.L18
+ 383              	.L29:
+ 384              		.loc 1 72 28 discriminator 3 view .LVU107
+ 385              	.LBE10:
+ 386              		.loc 1 73 4 is_stmt 1 view .LVU108
+ 387              		.loc 1 74 4 view .LVU109
+ 388 015c 0A22     		movs	r2, #10
+ 389 015e 04A9     		add	r1, sp, #16
+ 390 0160 4046     		mov	r0, r8
+ 391 0162 2C4B     		ldr	r3, .L33+20
+ 392 0164 9847     		blx	r3
+ 393              	.LVL44:
+ 394              		.loc 1 75 4 view .LVU110
+ 395 0166 CA21     		movs	r1, #202
+ 396 0168 0020     		movs	r0, #0
+ 397 016a 254B     		ldr	r3, .L33
+ 398 016c 9847     		blx	r3
+ 399              	.LVL45:
+ARM GAS  C:\Users\popov\AppData\Local\Temp\cccVI6EO.s 			page 8
+
+
+ 400              		.loc 1 76 4 view .LVU111
+ 401              	.LBB11:
+ 402              		.loc 1 76 9 view .LVU112
+ 403              		.loc 1 76 13 is_stmt 0 view .LVU113
+ 404 016e 0024     		movs	r4, #0
+ 405              	.LVL46:
+ 406              	.L20:
+ 407              		.loc 1 76 20 is_stmt 1 discriminator 1 view .LVU114
+ 408              		.loc 1 76 24 is_stmt 0 discriminator 1 view .LVU115
+ 409 0170 04A8     		add	r0, sp, #16
+ 410 0172 254B     		ldr	r3, .L33+8
+ 411 0174 9847     		blx	r3
+ 412              	.LVL47:
+ 413              		.loc 1 76 4 discriminator 1 view .LVU116
+ 414 0176 A042     		cmp	r0, r4
+ 415 0178 08D9     		bls	.L30
+ 416              		.loc 1 76 46 is_stmt 1 discriminator 3 view .LVU117
+ 417              		.loc 1 76 82 is_stmt 0 discriminator 3 view .LVU118
+ 418 017a 12AB     		add	r3, sp, #72
+ 419 017c 2344     		add	r3, r3, r4
+ 420              		.loc 1 76 46 discriminator 3 view .LVU119
+ 421 017e 13F8381C 		ldrb	r1, [r3, #-56]	@ zero_extendqisi2
+ 422 0182 0120     		movs	r0, #1
+ 423 0184 1E4B     		ldr	r3, .L33
+ 424 0186 9847     		blx	r3
+ 425              	.LVL48:
+ 426              		.loc 1 76 41 is_stmt 1 discriminator 3 view .LVU120
+ 427              		.loc 1 76 42 is_stmt 0 discriminator 3 view .LVU121
+ 428 0188 0134     		adds	r4, r4, #1
+ 429              	.LVL49:
+ 430              		.loc 1 76 42 discriminator 3 view .LVU122
+ 431 018a F1E7     		b	.L20
+ 432              	.L30:
+ 433              		.loc 1 76 42 discriminator 3 view .LVU123
+ 434              	.LBE11:
+ 435              	.LBB12:
+ 436              		.loc 1 78 13 view .LVU124
+ 437 018c 0024     		movs	r4, #0
+ 438              	.LVL50:
+ 439              		.loc 1 78 13 view .LVU125
+ 440 018e 03E0     		b	.L22
+ 441              	.LVL51:
+ 442              	.L23:
+ 443              		.loc 1 78 39 is_stmt 1 discriminator 3 view .LVU126
+ 444 0190 0820     		movs	r0, #8
+ 445 0192 214B     		ldr	r3, .L33+24
+ 446 0194 9847     		blx	r3
+ 447              	.LVL52:
+ 448              		.loc 1 78 34 discriminator 3 view .LVU127
+ 449              		.loc 1 78 35 is_stmt 0 discriminator 3 view .LVU128
+ 450 0196 0134     		adds	r4, r4, #1
+ 451              	.LVL53:
+ 452              	.L22:
+ 453              		.loc 1 78 20 is_stmt 1 discriminator 1 view .LVU129
+ 454              		.loc 1 78 4 is_stmt 0 discriminator 1 view .LVU130
+ 455 0198 A542     		cmp	r5, r4
+ 456 019a F9DC     		bgt	.L23
+ARM GAS  C:\Users\popov\AppData\Local\Temp\cccVI6EO.s 			page 9
+
+
+ 457              		.loc 1 78 4 discriminator 1 view .LVU131
+ 458              	.LBE12:
+ 459              		.loc 1 79 4 is_stmt 1 view .LVU132
+ 460              	.LVL54:
+ 461              		.loc 1 81 4 view .LVU133
+ 462 019c 02A8     		add	r0, sp, #8
+ 463 019e 1F4C     		ldr	r4, .L33+28
+ 464              	.LVL55:
+ 465              		.loc 1 81 4 is_stmt 0 view .LVU134
+ 466 01a0 A047     		blx	r4
+ 467              	.LVL56:
+ 468              		.loc 1 82 4 is_stmt 1 view .LVU135
+ 469 01a2 2F20     		movs	r0, #47
+ 470 01a4 1C4D     		ldr	r5, .L33+24
+ 471 01a6 A847     		blx	r5
+ 472              	.LVL57:
+ 473              		.loc 1 83 4 view .LVU136
+ 474 01a8 04A8     		add	r0, sp, #16
+ 475 01aa A047     		blx	r4
+ 476              	.LVL58:
+ 477              		.loc 1 84 4 view .LVU137
+ 478 01ac 2F20     		movs	r0, #47
+ 479 01ae A847     		blx	r5
+ 480              	.LVL59:
+ 481              		.loc 1 85 4 view .LVU138
+ 482 01b0 6846     		mov	r0, sp
+ 483 01b2 A047     		blx	r4
+ 484              	.LVL60:
+ 485              		.loc 1 55 14 is_stmt 0 view .LVU139
+ 486 01b4 C346     		mov	fp, r8
+ 487              		.loc 1 54 14 view .LVU140
+ 488 01b6 BA46     		mov	r10, r7
+ 489              		.loc 1 53 14 view .LVU141
+ 490 01b8 B146     		mov	r9, r6
+ 491              		.loc 1 79 13 view .LVU142
+ 492 01ba 1425     		movs	r5, #20
+ 493              	.LVL61:
+ 494              	.L9:
+ 495              		.loc 1 79 13 view .LVU143
+ 496              	.LBE6:
+ 497              		.loc 1 88 3 is_stmt 1 view .LVU144
+ 498 01bc C820     		movs	r0, #200
+ 499 01be 184B     		ldr	r3, .L33+32
+ 500 01c0 9847     		blx	r3
+ 501              	.LVL62:
+ 502              	.LBE5:
+ 503              		.loc 1 45 8 view .LVU145
+ 504              	.L24:
+ 505              		.loc 1 45 2 view .LVU146
+ 506              	.LBB15:
+ 507              		.loc 1 47 3 view .LVU147
+ 508              		.loc 1 47 14 is_stmt 0 view .LVU148
+ 509 01c2 184B     		ldr	r3, .L33+36
+ 510 01c4 9847     		blx	r3
+ 511              	.LVL63:
+ 512              		.loc 1 47 7 view .LVU149
+ 513 01c6 184C     		ldr	r4, .L33+40
+ARM GAS  C:\Users\popov\AppData\Local\Temp\cccVI6EO.s 			page 10
+
+
+ 514 01c8 A047     		blx	r4
+ 515              	.LVL64:
+ 516 01ca 0646     		mov	r6, r0
+ 517              	.LVL65:
+ 518              		.loc 1 48 3 is_stmt 1 view .LVU150
+ 519              		.loc 1 48 14 is_stmt 0 view .LVU151
+ 520 01cc 174B     		ldr	r3, .L33+44
+ 521 01ce 9847     		blx	r3
+ 522              	.LVL66:
+ 523              		.loc 1 48 7 view .LVU152
+ 524 01d0 A047     		blx	r4
+ 525              	.LVL67:
+ 526 01d2 0746     		mov	r7, r0
+ 527              	.LVL68:
+ 528              		.loc 1 49 3 is_stmt 1 view .LVU153
+ 529              		.loc 1 49 14 is_stmt 0 view .LVU154
+ 530 01d4 164B     		ldr	r3, .L33+48
+ 531 01d6 9847     		blx	r3
+ 532              	.LVL69:
+ 533              		.loc 1 49 7 view .LVU155
+ 534 01d8 A047     		blx	r4
+ 535              	.LVL70:
+ 536 01da 8046     		mov	r8, r0
+ 537              	.LVL71:
+ 538              		.loc 1 51 3 is_stmt 1 view .LVU156
+ 539              		.loc 1 51 6 is_stmt 0 view .LVU157
+ 540 01dc B145     		cmp	r9, r6
+ 541 01de 3FF46CAF 		beq	.L31
+ 542              	.L8:
+ 543              	.LBB14:
+ 544              		.loc 1 53 4 is_stmt 1 view .LVU158
+ 545              	.LVL72:
+ 546              		.loc 1 54 4 view .LVU159
+ 547              		.loc 1 55 4 view .LVU160
+ 548              		.loc 1 57 4 view .LVU161
+ 549 01e2 9A21     		movs	r1, #154
+ 550 01e4 0020     		movs	r0, #0
+ 551              	.LVL73:
+ 552              		.loc 1 57 4 is_stmt 0 view .LVU162
+ 553 01e6 064B     		ldr	r3, .L33
+ 554 01e8 9847     		blx	r3
+ 555              	.LVL74:
+ 556              		.loc 1 58 4 is_stmt 1 view .LVU163
+ 557              	.LBB13:
+ 558              		.loc 1 58 9 view .LVU164
+ 559              		.loc 1 58 13 is_stmt 0 view .LVU165
+ 560 01ea 0024     		movs	r4, #0
+ 561              	.LVL75:
+ 562              	.L10:
+ 563              		.loc 1 58 20 is_stmt 1 discriminator 1 view .LVU166
+ 564              		.loc 1 58 4 is_stmt 0 discriminator 1 view .LVU167
+ 565 01ec 052C     		cmp	r4, #5
+ 566 01ee 3FF76BAF 		bgt	.L32
+ 567              		.loc 1 58 32 is_stmt 1 discriminator 3 view .LVU168
+ 568 01f2 2021     		movs	r1, #32
+ 569 01f4 0120     		movs	r0, #1
+ 570 01f6 024B     		ldr	r3, .L33
+ARM GAS  C:\Users\popov\AppData\Local\Temp\cccVI6EO.s 			page 11
+
+
+ 571 01f8 9847     		blx	r3
+ 572              	.LVL76:
+ 573              		.loc 1 58 27 discriminator 3 view .LVU169
+ 574              		.loc 1 58 28 is_stmt 0 discriminator 3 view .LVU170
+ 575 01fa 0134     		adds	r4, r4, #1
+ 576              	.LVL77:
+ 577              		.loc 1 58 28 discriminator 3 view .LVU171
+ 578 01fc F6E7     		b	.L10
+ 579              	.L34:
+ 580 01fe 00BF     		.align	2
+ 581              	.L33:
+ 582 0200 00000000 		.word	LCD_CommandEnqueue
+ 583 0204 00000000 		.word	.LANCHOR0
+ 584 0208 00000000 		.word	strlen
+ 585 020c 10000000 		.word	.LANCHOR0+16
+ 586 0210 20000000 		.word	.LANCHOR0+32
+ 587 0214 00000000 		.word	itoa
+ 588 0218 00000000 		.word	UART_AsyncTransmitCharacter
+ 589 021c 00000000 		.word	UART_AsyncTransmitString
+ 590 0220 00000000 		.word	vTaskDelay
+ 591 0224 00000000 		.word	TEMP_GetCurrentValue
+ 592 0228 00000000 		.word	__aeabi_f2iz
+ 593 022c 00000000 		.word	AZIM_GetCurrentValue
+ 594 0230 00000000 		.word	VELO_GetCurrentValue
+ 595              	.LBE13:
+ 596              	.LBE14:
+ 597              	.LBE15:
+ 598              		.cfi_endproc
+ 599              	.LFE4:
+ 601              		.section	.rodata.homeworkInit.str1.4,"aMS",%progbits,1
+ 602              		.align	2
+ 603              	.LC3:
+ 604 0000 48575F54 		.ascii	"HW_Task\000"
+ 604      61736B00 
+ 605              		.section	.text.homeworkInit,"ax",%progbits
+ 606              		.align	1
+ 607              		.global	homeworkInit
+ 608              		.syntax unified
+ 609              		.thumb
+ 610              		.thumb_func
+ 611              		.fpu softvfp
+ 613              	homeworkInit:
+ 614              	.LFB5:
+ 615              		.loc 1 93 1 is_stmt 1 view -0
+ 616              		.cfi_startproc
+ 617              		@ args = 0, pretend = 0, frame = 0
+ 618              		@ frame_needed = 0, uses_anonymous_args = 0
+ 619 0000 10B5     		push	{r4, lr}
+ 620              	.LCFI2:
+ 621              		.cfi_def_cfa_offset 8
+ 622              		.cfi_offset 4, -8
+ 623              		.cfi_offset 14, -4
+ 624 0002 82B0     		sub	sp, sp, #8
+ 625              	.LCFI3:
+ 626              		.cfi_def_cfa_offset 16
+ 627              		.loc 1 94 2 view .LVU173
+ 628 0004 084B     		ldr	r3, .L37
+ARM GAS  C:\Users\popov\AppData\Local\Temp\cccVI6EO.s 			page 12
+
+
+ 629 0006 9847     		blx	r3
+ 630              	.LVL78:
+ 631              		.loc 1 95 2 view .LVU174
+ 632 0008 084B     		ldr	r3, .L37+4
+ 633 000a 9847     		blx	r3
+ 634              	.LVL79:
+ 635              		.loc 1 96 2 view .LVU175
+ 636 000c 084B     		ldr	r3, .L37+8
+ 637 000e 9847     		blx	r3
+ 638              	.LVL80:
+ 639              		.loc 1 97 2 view .LVU176
+ 640 0010 0023     		movs	r3, #0
+ 641 0012 0193     		str	r3, [sp, #4]
+ 642 0014 0522     		movs	r2, #5
+ 643 0016 0092     		str	r2, [sp]
+ 644 0018 4022     		movs	r2, #64
+ 645 001a 0649     		ldr	r1, .L37+12
+ 646 001c 0648     		ldr	r0, .L37+16
+ 647 001e 074C     		ldr	r4, .L37+20
+ 648 0020 A047     		blx	r4
+ 649              	.LVL81:
+ 650              		.loc 1 98 1 is_stmt 0 view .LVU177
+ 651 0022 02B0     		add	sp, sp, #8
+ 652              	.LCFI4:
+ 653              		.cfi_def_cfa_offset 8
+ 654              		@ sp needed
+ 655 0024 10BD     		pop	{r4, pc}
+ 656              	.L38:
+ 657 0026 00BF     		.align	2
+ 658              	.L37:
+ 659 0028 00000000 		.word	UART_Init
+ 660 002c 00000000 		.word	LCD_Init
+ 661 0030 00000000 		.word	TEMP_Init
+ 662 0034 00000000 		.word	.LC3
+ 663 0038 00000000 		.word	homeworkTask
+ 664 003c 00000000 		.word	xTaskCreate
+ 665              		.cfi_endproc
+ 666              	.LFE5:
+ 668              		.section	.rodata
+ 669              		.align	2
+ 670              		.set	.LANCHOR0,. + 0
+ 671              	.LC0:
+ 672 0000 54656D70 		.ascii	"Temper: \000"
+ 672      65723A20 
+ 672      00
+ 673 0009 00000000 		.space	6
+ 673      0000
+ 674 000f 00       		.space	1
+ 675              	.LC1:
+ 676 0010 417A696D 		.ascii	"Azimut: \000"
+ 676      75743A20 
+ 676      00
+ 677 0019 00000000 		.space	6
+ 677      0000
+ 678 001f 00       		.space	1
+ 679              	.LC2:
+ 680 0020 42727A69 		.ascii	"Brzina: \000"
+ARM GAS  C:\Users\popov\AppData\Local\Temp\cccVI6EO.s 			page 13
+
+
+ 680      6E613A20 
+ 680      00
+ 681 0029 00000000 		.space	6
+ 681      0000
+ 682              		.text
+ 683              	.Letext0:
+ 684              		.file 2 "../e:\\petar\\etf\\4. godina (ir)\\7. semestar\\mips\\eclipse embedded cdt\\gnu mcu\\arm-
+ 685              		.file 3 "../e:\\petar\\etf\\4. godina (ir)\\7. semestar\\mips\\eclipse embedded cdt\\gnu mcu\\arm-
+ 686              		.file 4 "../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM3/portmacro.h"
+ 687              		.file 5 "../Core/Inc/driver_uart.h"
+ 688              		.file 6 "../Core/Inc/driver_lcd.h"
+ 689              		.file 7 "../Core/Inc/driver_temp.h"
+ 690              		.file 8 "../Middlewares/Third_Party/FreeRTOS/Source/include/task.h"
+ 691              		.file 9 "../e:\\petar\\etf\\4. godina (ir)\\7. semestar\\mips\\eclipse embedded cdt\\gnu mcu\\arm-
+ 692              		.file 10 "../<built-in>"
+ARM GAS  C:\Users\popov\AppData\Local\Temp\cccVI6EO.s 			page 14
+
+
+DEFINED SYMBOLS
+                            *ABS*:0000000000000000 homework.c
+C:\Users\popov\AppData\Local\Temp\cccVI6EO.s:17     .text.homeworkTask:0000000000000000 $t
+C:\Users\popov\AppData\Local\Temp\cccVI6EO.s:24     .text.homeworkTask:0000000000000000 homeworkTask
+C:\Users\popov\AppData\Local\Temp\cccVI6EO.s:582    .text.homeworkTask:0000000000000200 $d
+C:\Users\popov\AppData\Local\Temp\cccVI6EO.s:602    .rodata.homeworkInit.str1.4:0000000000000000 $d
+C:\Users\popov\AppData\Local\Temp\cccVI6EO.s:606    .text.homeworkInit:0000000000000000 $t
+C:\Users\popov\AppData\Local\Temp\cccVI6EO.s:613    .text.homeworkInit:0000000000000000 homeworkInit
+C:\Users\popov\AppData\Local\Temp\cccVI6EO.s:659    .text.homeworkInit:0000000000000028 $d
+C:\Users\popov\AppData\Local\Temp\cccVI6EO.s:669    .rodata:0000000000000000 $d
+
+UNDEFINED SYMBOLS
+__aeabi_f2iz
+LCD_CommandEnqueue
+strlen
+itoa
+UART_AsyncTransmitCharacter
+UART_AsyncTransmitString
+vTaskDelay
+TEMP_GetCurrentValue
+AZIM_GetCurrentValue
+VELO_GetCurrentValue
+UART_Init
+LCD_Init
+TEMP_Init
+xTaskCreate
